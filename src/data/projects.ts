@@ -54,6 +54,7 @@ export const projects: readonly Project[] = [
   {
     slug: "thedevslogic-studio",
     name: "TheDevsLogic",
+    url: "https://thedevslogic.netlify.app/",
     category: "Studio website",
     preview: "studio",
     screenshot: {

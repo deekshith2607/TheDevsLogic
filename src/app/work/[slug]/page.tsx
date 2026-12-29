@@ -14,7 +14,32 @@ export function generateStaticParams() { return projects.map(({ slug }) => ({ sl
 export async function generateMetadata({ params }: ProjectPageProps): Promise<Metadata> {
   const { slug } = await params;
   const project = projects.find((item) => item.slug === slug);
-  return project ? { title: `${project.name} | TheDevsLogic`, description: project.description ?? `${project.name} — selected work from TheDevsLogic.` } : {};
+  if (!project) return {};
+
+  const description =
+    project.caseStudy?.summary ??
+    project.description ??
+    `${project.name} — selected work from TheDevsLogic.`;
+  const image = project.screenshot?.src;
+
+  return {
+    title: project.name,
+    description,
+    alternates: { canonical: `/work/${project.slug}` },
+    openGraph: {
+      title: `${project.name} | TheDevsLogic`,
+      description,
+      type: "article",
+      url: `/work/${project.slug}`,
+      ...(image ? { images: [{ url: image, alt: project.screenshot?.alt }] } : {}),
+    },
+    twitter: {
+      card: image ? "summary_large_image" : "summary",
+      title: `${project.name} | TheDevsLogic`,
+      description,
+      ...(image ? { images: [image] } : {}),
+    },
+  };
 }
 
 export default async function ProjectPage({ params }: ProjectPageProps) {

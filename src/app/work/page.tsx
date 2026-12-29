@@ -6,8 +6,15 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { projects } from "@/data/projects";
 
 export const metadata: Metadata = {
-  title: "Selected Work | TheDevsLogic",
+  title: "Selected Work",
   description: "Selected digital work from TheDevsLogic.",
+  alternates: { canonical: "/work" },
+  openGraph: {
+    title: "Selected Work | TheDevsLogic",
+    description: "Explore selected digital projects by TheDevsLogic.",
+    type: "website",
+    url: "/work",
+  },
 };
 
 export default function WorkPage() {
