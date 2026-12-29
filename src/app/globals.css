@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --tdl-bg: #101216;
+  --tdl-surface: #1c222b;
+  --tdl-surface-high: #252c37;
+  --tdl-accent: #c69a6d;
+  --tdl-text: #f2eee7;
+  --tdl-muted: #a6a39d;
+  --tdl-border: #343a45;
+  --tdl-display-font: "Arial", "Helvetica Neue", sans-serif;
+  --tdl-body-font: "Arial", "Helvetica Neue", sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--tdl-bg);
+  --color-foreground: var(--tdl-text);
+  --color-surface: var(--tdl-surface);
+  --color-surface-high: var(--tdl-surface-high);
+  --color-accent: var(--tdl-accent);
+  --color-muted: var(--tdl-muted);
+  --color-outline: #343a45;
+  --font-sans: var(--tdl-body-font);
+  --font-display: var(--tdl-display-font);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--tdl-bg);
+}
+
+body {
+  margin: 0;
+  background: var(--tdl-bg);
+  color: var(--tdl-text);
+  font-family: var(--tdl-body-font);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  color: var(--tdl-bg);
+  background: var(--tdl-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
