@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 import { projects } from "@/data/projects";
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://thedevslogic.netlify.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://thedevslogic.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

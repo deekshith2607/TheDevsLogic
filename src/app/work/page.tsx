@@ -6,14 +6,22 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { projects } from "@/data/projects";
 
 export const metadata: Metadata = {
-  title: "Selected Work",
-  description: "Selected digital work from TheDevsLogic.",
+  title: "Selected Web Design & Digital Product Projects",
+  description:
+    "Browse websites and digital product projects designed and engineered by TheDevsLogic, with project details and live links.",
   alternates: { canonical: "/work" },
   openGraph: {
-    title: "Selected Work | TheDevsLogic",
-    description: "Explore selected digital projects by TheDevsLogic.",
+    title: "Selected Projects | TheDevsLogic",
+    description:
+      "Explore selected website and digital product projects from TheDevsLogic.",
     type: "website",
     url: "/work",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Selected Projects | TheDevsLogic",
+    description:
+      "A collection of websites and digital products designed and engineered by TheDevsLogic.",
   },
 };
 
