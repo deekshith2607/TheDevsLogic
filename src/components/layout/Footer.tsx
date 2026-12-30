@@ -12,7 +12,7 @@ const footerLinks = [
 export function Footer() {
   return (
     <footer className="border-t border-white/[0.07] bg-[#101216] px-5 py-8 sm:px-8 lg:px-12">
-      <div className="mx-auto flex max-w-[1280px] flex-col gap-7 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mx-auto flex max-w-7xl flex-col gap-7 sm:flex-row sm:items-center sm:justify-between">
         <Link
           href="/"
           className="font-display text-base font-semibold tracking-tight"

@@ -45,7 +45,7 @@ export function Approach() {
                   key={step.number}
                   className="relative border-l border-white/10 py-1 pl-5 pb-8 sm:pr-5"
                 >
-                  <span className="absolute -left-[5px] top-1 size-[9px] rounded-full border border-accent bg-[#101216]" />
+                  <span className="absolute -left-1.25 top-1 size-2.25 rounded-full border border-accent bg-[#101216]" />
                   <span className="font-mono text-[10px] text-accent">
                     STEP {step.number}
                   </span>

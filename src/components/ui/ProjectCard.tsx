@@ -59,9 +59,9 @@ export function ProjectCard({ project }: { project: Project }) {
             <div className="relative flex-1">
               <div className="mb-3 h-px w-full bg-white/10" />
               <div className="grid grid-cols-3 gap-2">
-                <div className="h-12 border border-white/[0.08] bg-white/[0.025] sm:h-16" />
-                <div className="h-12 border border-white/[0.08] bg-white/[0.04] sm:h-16" />
-                <div className="h-12 border border-white/[0.08] bg-white/[0.025] sm:h-16" />
+                <div className="h-12 border border-white/8 bg-white/2.5 sm:h-16" />
+                <div className="h-12 border border-white/8 bg-white/ sm:h-16" />
+                <div className="h-12 border  border-white/8 bg-white/2.5 sm:h-16" />
               </div>
               <div
                 className="mt-2 h-1 w-2/5"

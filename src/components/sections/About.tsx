@@ -8,7 +8,7 @@ export function About() {
       id="about"
       className="border-t border-white/[0.07] bg-[#1c222b] px-5 py-20 sm:px-8 lg:px-12 lg:py-28"
     >
-      <div className="mx-auto grid max-w-[1280px] gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+      <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
         <SectionHeading
           eyebrow="About TheDevsLogic"
           title="Curiosity drives us. Engineering makes it real."
@@ -20,7 +20,7 @@ export function About() {
               key={item}
               className="flex items-center justify-between border-b border-white/[0.07] py-5 last:border-0"
             >
-              <span className="font-display text-lg tracking-[-0.025em]">
+              <span className="font-display text-lg tracking-tight">
                 {item}
               </span>
               <span className="font-mono text-[10px] text-accent">

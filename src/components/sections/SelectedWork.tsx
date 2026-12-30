@@ -8,7 +8,7 @@ export function SelectedWork() {
       id="work"
       className="border-t border-white/[0.07] px-5 py-20 sm:px-8 lg:px-12 lg:py-28"
     >
-      <div className="mx-auto max-w-[1280px]">
+      <div className="mx-auto max-w-7xl">
         <div className="flex flex-wrap items-end justify-between gap-5">
           <SectionHeading
             eyebrow="Selected work"
