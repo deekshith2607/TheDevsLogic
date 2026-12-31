@@ -1,4 +1,6 @@
+
 import type { Metadata } from "next";
+
 import { Hero } from "@/components/sections/Hero";
 import { Navbar } from "@/components/layout/Navbar";
 import { Services } from "@/components/sections/Services";
@@ -12,9 +14,14 @@ import { Footer } from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
   title: "Digital Engineering Studio for Products & Businesses",
+
   description:
     "TheDevsLogic turns business challenges and product ideas into thoughtful digital products, websites, and software systems.",
-  alternates: { canonical: "/" },
+
+  alternates: {
+    canonical: "/",
+  },
+
   openGraph: {
     title: "TheDevsLogic — Digital Engineering Studio",
     description:
@@ -22,14 +29,32 @@ export const metadata: Metadata = {
     type: "website",
     url: "/",
   },
+
   twitter: {
     card: "summary_large_image",
     title: "TheDevsLogic — Digital Engineering Studio",
     description:
-      "Thoughtful digital products, websites, and software systems, engineered around your business challenge.",
+      "Thoughtful digital products, websites, and software systems, engineered around your business challenges.",
   },
 };
 
 export default function HomePage() {
-  return <><Navbar /><main id="top"><Hero /><Services /><ProblemSection /><SelectedWork /><Approach /><About /><FAQ /><Contact /></main><Footer /></>;
+  return (
+    <>
+      <Navbar />
+
+      <main id="top">
+        <Hero />
+        <Services />
+        <ProblemSection />
+        <SelectedWork />
+        <Approach />
+        <About />
+        <FAQ />
+        <Contact />
+      </main>
+
+      <Footer />
+    </>
+  );
 }

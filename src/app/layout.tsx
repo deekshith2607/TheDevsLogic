@@ -1,17 +1,25 @@
+
 import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://thedevslogic.netlify.app/",
+    process.env.NEXT_PUBLIC_SITE_URL ??
+      "https://thedevslogic.netlify.app"
   ),
+
   title: {
     default: "TheDevsLogic — Think. Engineer. Build.",
     template: "%s | TheDevsLogic",
   },
+
   description:
-    "A digital engineering studio turning business challenges and product ideas into thoughtful digital solutions.",
-  alternates: { canonical: "/" },
+    "TheDevsLogic is a digital engineering studio building websites, full-stack applications, and thoughtful software solutions for businesses.",
+
+  alternates: {
+    canonical: "/",
+  },
+
   robots: {
     index: true,
     follow: true,
@@ -23,25 +31,38 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
+
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/favicon.png", type: "image/png" },
+    ],
+  },
+
   openGraph: {
     title: "TheDevsLogic — Think. Engineer. Build.",
-    description: "We don't just build. We engineer solutions.",
+    description:
+      "We design and engineer websites, digital products, and software systems for ambitious businesses.",
     type: "website",
     siteName: "TheDevsLogic",
     locale: "en_US",
     url: "/",
   },
+
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "TheDevsLogic — Think. Engineer. Build.",
-    description: "We don't just build. We engineer solutions.",
+    description:
+      "Thoughtful digital products, websites, and software systems, engineered around your business challenges.",
   },
-  icons: {
-  icon: [
-    { url: "/favicon.ico" },
-    { url: "/favicon.png", type: "image/png" },
-  ],
-},
+};
+
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "TheDevsLogic",
+  alternateName: "The Devs Logic",
+  url: "https://thedevslogic.netlify.app/",
 };
 
 export default function RootLayout({
@@ -57,13 +78,7 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "WebSite",
-              name: "TheDevsLogic",
-              alternateName: "The Devs Logic",
-              url: "https://thedevslogic.netlify.app/",
-            }),
+            __html: JSON.stringify(websiteSchema),
           }}
         />
       </body>
