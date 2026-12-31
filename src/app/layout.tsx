@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://thedevslogic.com",
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://thedevslogic.netlify.app/",
   ),
   title: {
     default: "TheDevsLogic — Think. Engineer. Build.",
@@ -36,6 +36,12 @@ export const metadata: Metadata = {
     title: "TheDevsLogic — Think. Engineer. Build.",
     description: "We don't just build. We engineer solutions.",
   },
+  icons: {
+  icon: [
+    { url: "/favicon.ico" },
+    { url: "/favicon.png", type: "image/png" },
+  ],
+},
 };
 
 export default function RootLayout({
@@ -45,7 +51,22 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {children}
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: "TheDevsLogic",
+              alternateName: "The Devs Logic",
+              url: "https://thedevslogic.netlify.app/",
+            }),
+          }}
+        />
+      </body>
     </html>
   );
 }
